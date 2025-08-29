@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мій сайт-візитка</title>
+  <style type="text/css">
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    @media(max-width: 760px){
+      header{
+        height: 75px
+      }
+    }
+    header h1{
+      margin: 0;
+    }
+    @media (max-width: 761px) and (max-width: 1240px){
+      header{
+        background: orange;
+      }
+    }
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+     @media(max-width: 760px){
+      nav{
+        display: none;
+      }
+     }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 80%;
+      margin: 20px auto;
+      width: 1000px;
+    }
+    @media (max-width: : 1024px){
+      .container{
+        text-align: center;
+      }
+    }
+    section {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+/* картинки в секції */
+img{
+    width: 320px;
+
+}
+ul{
+    display: flex;
+    gap: 20px;
+}
+@media (max-width: 1024px){
+  ul{
+    display: block;
+  }
+}
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+  <link rel="stylesheet" href="14style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Привіт, я Артем</h1>
+    <p>Мій перший сайт-візитка</p>
+  </header>
+
+  <nav>
+    <a href="#about">Про мене</a>
+    <a href="#portfolio">Портфоліо</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <h2>Про мене</h2>
+      <p>Я вивчаю веб-розробку та створюю власні навчальні проекти. Цей сайт — простий приклад на HTML та CSS.</p>
+    </section>
+
+    <section id="portfolio">
+      <h2>Портфоліо</h2>
+      <p>Поки що у мене невеликий досвід, але я працюю над різними проектами:</p>
+      <ul>
+        <li><p>Калькулятор</p>
+		<!--додай картинку  -->
+ <img src="https://www.bing.com/images/search?view=detailV2&ccid=My1xwqy0&id=4794DEF74ACAA242F18E54741A57CE0E4DBE9538&thid=OIP.My1xwqy0K989_1R7sUl2owHaEK&mediaurl=https%3a%2f%2fcs12.pikabu.ru%2fpost_img%2fbig%2f2022%2f12%2f02%2f2%2f1669943349113173942.jpg&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.332d71c2acb42bdf3dff547bb14976a3%3frik%3dOJW%252bTQ7OVxp0VA%26pid%3dImgRaw%26r%3d0&exph=1080&expw=1920&q=rfhnbyrb&FORM=IRPRST&ck=BC9196A037DFE8E530B823435DC5343E&selectedIndex=0&itb=0">
+		<img src="" alt=""></li>
+        <li><p>Міні-ігри </p><img src="" alt=""></li>
+			<!--додай картинку  -->
+       <img src="https://www.bing.com/images/search?view=detailV2&ccid=My1xwqy0&id=4794DEF74ACAA242F18E54741A57CE0E4DBE9538&thid=OIP.My1xwqy0K989_1R7sUl2owHaEK&mediaurl=https%3a%2f%2fcs12.pikabu.ru%2fpost_img%2fbig%2f2022%2f12%2f02%2f2%2f1669943349113173942.jpg&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.332d71c2acb42bdf3dff547bb14976a3%3frik%3dOJW%252bTQ7OVxp0VA%26pid%3dImgRaw%26r%3d0&exph=1080&expw=1920&q=rfhnbyrb&FORM=IRPRST&ck=BC9196A037DFE8E530B823435DC5343E&selectedIndex=0&itb=0">
+			
+        <li><p>Навчальні сайти</p><img src="" alt=""></li>
+
+			<!--додай картинку  -->
+       <img src="https://www.bing.com/images/search?view=detailV2&ccid=My1xwqy0&id=4794DEF74ACAA242F18E54741A57CE0E4DBE9538&thid=OIP.My1xwqy0K989_1R7sUl2owHaEK&mediaurl=https%3a%2f%2fcs12.pikabu.ru%2fpost_img%2fbig%2f2022%2f12%2f02%2f2%2f1669943349113173942.jpg&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.332d71c2acb42bdf3dff547bb14976a3%3frik%3dOJW%252bTQ7OVxp0VA%26pid%3dImgRaw%26r%3d0&exph=1080&expw=1920&q=rfhnbyrb&FORM=IRPRST&ck=BC9196A037DFE8E530B823435DC5343E&selectedIndex=0&itb=0">
+      </ul>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакти</h2>
+      <p>Email: <a href="mailto:test@gmail.com">test@gmail.com</a></p>
+      <p>Телефон: +380 00 000 00 00</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 Мій сайт-візитка</p>
+  </footer>
+
+</body>
+</html>
